@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Live Voting</title>
+
+    <link rel="stylesheet" href="global.css">
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>What is your favorite programming language?</h2>
+
+        <div>
+            <button onclick="vote('JavaScript')">JavaScript</button>
+            <button onclick="vote('Python')">Python</button>
+            <button onclick="vote('C#')">C#</button>
+        </div>
+
+        <br>
+
+        <button class="reset" onclick="resetPoll()">Reset Poll</button>
+
+        <div class="results" id="results"></div>
+
+    </div>
+
+</body>
+
+</html>
